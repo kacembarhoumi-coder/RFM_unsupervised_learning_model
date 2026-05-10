@@ -1,0 +1,1 @@
+["recency", "frequency", "monetary", "monetary_trend", "avg_days_between_purchases", "purchase_velocity", "n_unique_products", "n_unique_invoices", "avg_basket_size", "avg_items_per_order", "avg_order_value", "max_order_value", "min_order_value", "std_order_value", "cv_order_value", "T", "early_repeat", "days_since_second_purchase", "recency_consistency"]
